@@ -1,0 +1,122 @@
+/* /* Main page
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Main container */
+/* .main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+} */
+
+/* Form card */
+/* .center {
+  width: 100%;
+  max-width: 850px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+} */
+
+/* Main heading */
+/* .center h1 {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 28px;
+  color: #2563eb;
+  margin-bottom: 12px;
+} */
+
+/* Live data preview */
+/* .center h2 {
+  font-size: 14px;
+  font-weight: 500;
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+  overflow-wrap: anywhere;
+} */
+
+/* Input fields */
+/* .center input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 14px;
+  font-size: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+} */
+
+/* Input focus effect */
+/* .center input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+} */
+
+/* Submit button */
+/* .center button {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+} */
+
+/* .center button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.center button:active {
+  transform: translateY(0);
+}
+
+/* Mobile responsive design */
+/* @media (max-width: 600px) {
+  .main {
+    padding: 20px 12px;
+  } */
+
+/* .center {
+    grid-template-columns: 1fr;
+    padding: 22px;
+    gap: 14px;
+  } */
+
+/* .center h1 {
+    font-size: 23px;
+  }
+}  */
+
+/* .active {
+  border-bottom: 3px solid #007bff;
+  padding-bottom: 5px;
+  color: #007bff;
+  font-weight: bold;
+} */
